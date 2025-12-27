@@ -1,0 +1,14 @@
+E:\VsCode\CSharpFundamentals\bin\Debug\net10.0\CSharpFundamentals.exe
+E:\VsCode\CSharpFundamentals\bin\Debug\net10.0\CSharpFundamentals.deps.json
+E:\VsCode\CSharpFundamentals\bin\Debug\net10.0\CSharpFundamentals.runtimeconfig.json
+E:\VsCode\CSharpFundamentals\bin\Debug\net10.0\CSharpFundamentals.dll
+E:\VsCode\CSharpFundamentals\bin\Debug\net10.0\CSharpFundamentals.pdb
+E:\VsCode\CSharpFundamentals\obj\Debug\net10.0\CSharpFundamentals.GeneratedMSBuildEditorConfig.editorconfig
+E:\VsCode\CSharpFundamentals\obj\Debug\net10.0\CSharpFundamentals.AssemblyInfoInputs.cache
+E:\VsCode\CSharpFundamentals\obj\Debug\net10.0\CSharpFundamentals.AssemblyInfo.cs
+E:\VsCode\CSharpFundamentals\obj\Debug\net10.0\CSharpFundamentals.csproj.CoreCompileInputs.cache
+E:\VsCode\CSharpFundamentals\obj\Debug\net10.0\CSharpFundamentals.dll
+E:\VsCode\CSharpFundamentals\obj\Debug\net10.0\refint\CSharpFundamentals.dll
+E:\VsCode\CSharpFundamentals\obj\Debug\net10.0\CSharpFundamentals.pdb
+E:\VsCode\CSharpFundamentals\obj\Debug\net10.0\CSharpFundamentals.genruntimeconfig.cache
+E:\VsCode\CSharpFundamentals\obj\Debug\net10.0\ref\CSharpFundamentals.dll
