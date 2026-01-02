@@ -50,3 +50,79 @@ class Hello
 `compile:` csc filename
 
 `Execute:` filename.exe
+
+
+## How to use array in c#
+
+***C# array use `heap memory` allocation thats why it use new keyword***
+***C++ array use `stack memory` allocation no need to use new keyword***
+
+
+```cs
+static void Main(string[] args)
+    {
+        int []a = new int[5];
+        for(int i = 0; i < a.Length; i++)
+        {
+            a[i] = i * 2;
+        }
+
+        foreach(var item in a)
+        {
+            Console.WriteLine(item);
+            // var is a keyword for implicit type inference, not a real type.
+        }
+    }
+```
+
+### Why C# hides manual stack allocation
+> In C++, you can make mistake like:
+ - Using memory that no longer exists
+ - Overwritting memory by accident
+ C# **doesn't allow this**, so program crashes less.
+
+**Adv:**
+- Can't point to destroy memory
+- language blocks this completely
+- removes unused objects autometically
+- don't have to remember to delete anything
+- threads are less likely to break each other's data.
+
+### What goes on the heap in C#?
+
+In C#, **heap allocation happens when you use** new for:
+
+- class
+- array
+- string
+- object
+
+## Two dimentional array in c#
+
+```cs
+static void Main(string[] args)
+    {
+        int [][]a = new int[10][];
+        for(int i = 0; i < a.Length; i++)
+        {
+            a[i] = new int[i + 1];
+        }
+
+        for(int i = 0; i < a.Length; i++)
+        {
+            for(int j = 0; j < a[i].Length; j++)
+            {
+                a[i][j] = i + j;
+            }
+        }
+
+        for(int i = 0; i < a.Length; i++)
+        {
+            for(int j = 0; j < a[i].Length; j++)
+            {
+                Console.Write(a[i][j] + " ");
+            }
+            Console.WriteLine();
+        }
+    }
+```

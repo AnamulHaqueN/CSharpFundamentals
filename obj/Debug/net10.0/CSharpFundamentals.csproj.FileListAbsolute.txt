@@ -12,3 +12,4 @@ E:\VsCode\CSharpFundamentals\obj\Debug\net10.0\refint\CSharpFundamentals.dll
 E:\VsCode\CSharpFundamentals\obj\Debug\net10.0\CSharpFundamentals.pdb
 E:\VsCode\CSharpFundamentals\obj\Debug\net10.0\CSharpFundamentals.genruntimeconfig.cache
 E:\VsCode\CSharpFundamentals\obj\Debug\net10.0\ref\CSharpFundamentals.dll
+E:\VsCode\CSharpFundamentals\obj\Debug\net10.0\CSharpFundamentals.sourcelink.json
