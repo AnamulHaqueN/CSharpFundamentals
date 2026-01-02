@@ -79,9 +79,10 @@ static void Main(string[] args)
 > In C++, you can make mistake like:
  - Using memory that no longer exists
  - Overwritting memory by accident
- C# **doesn't allow this**, so program crashes less.
 
-**Adv:**
+> C# **doesn't allow this**, so program crashes less.
+
+**Advantage of C# Over c++:**
 - Can't point to destroy memory
 - language blocks this completely
 - removes unused objects autometically
@@ -126,3 +127,46 @@ static void Main(string[] args)
         }
     }
 ```
+
+### Array function in c#
+
+**Sort:**
+ - Array.Sort(a)
+**Reverse:**
+ - Array.Reverse(a)
+
+
+ ### String in C#
+
+ ```cs
+ static void Main(string[] args)
+    {
+        string s = "Hello, World!";
+        char[] arr = s.ToCharArray();
+        Array.Reverse(arr);
+        string s2 = new string(arr);
+        Console.WriteLine(s == s2);
+        
+        foreach (char c in arr)
+        {
+            Console.Write(c);
+        }
+    }
+```
+
+### List in C#
+
+```cs
+static void Main(string[] args)
+    {
+        IList<string> items = new List<string> { "apple", "banana", "cherry" };
+        items.Add("mango");
+        items.Remove("banana");
+        items.Add("grape");
+        foreach (string item in items)
+        {
+            Console.WriteLine(item);
+        }
+    }
+```
+

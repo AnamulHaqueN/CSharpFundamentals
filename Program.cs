@@ -1,30 +1,37 @@
 ﻿using System;
 
+public class Student
+{
+    public string name;
+    public int id;
+
+    public Student()
+    {
+        name = "Unknown";
+        id = 0;
+    }
+
+    public Student(String name, int id)
+    {
+        this.name = name;
+        this.id = id;
+    }
+    public void showInfo()
+    {
+        Console.WriteLine("Name: " + name);
+        Console.WriteLine("ID: " + id);
+    }
+}
+
 class Program
 {
-    static void Main(string[] args)
+    public static void Main(string[] args)
     {
-        int [][]a = new int[10][];
-        for(int i = 0; i < a.Length; i++)
-        {
-            a[i] = new int[i + 1];
-        }
-
-        for(int i = 0; i < a.Length; i++)
-        {
-            for(int j = 0; j < a[i].Length; j++)
-            {
-                a[i][j] = i + j;
-            }
-        }
-
-        for(int i = 0; i < a.Length; i++)
-        {
-            for(int j = 0; j < a[i].Length; j++)
-            {
-                Console.Write(a[i][j] + " ");
-            }
-            Console.WriteLine();
-        }
+        Student s1 = new Student();
+        Student s3 = new Student("John", 100);
+        Student s2 = new Student("Anamul", 101); 
+        s1.showInfo();
+        s2.showInfo();
+        s3.showInfo();
     }
 }
